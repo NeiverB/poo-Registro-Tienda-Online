@@ -4,6 +4,7 @@ public class ;
     // ConstructorUsuario {
 
     // Atributos privados
+    private String id;
     private String nombre;
     private String apellido
     public Usuario(String nombre, String apellido, int telefono) {
